@@ -1,0 +1,19 @@
+{
+  "name": "create-cr-vue-app",
+  "version": "1.0.0",
+  "description": "CLI para criar projetos Vue com Vite + extras",
+  "bin": {
+    "create-cr-app": "./index.js"
+  },
+  "type": "module",
+  "preferGlobal": true,
+  "dependencies": {
+    "execa": "^8.0.1",
+    "fs-extra": "^11.2.0",
+    "prompts": "^2.4.2",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.2"
+  }
+}
